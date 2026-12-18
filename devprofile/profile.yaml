@@ -5,7 +5,7 @@ github_repo_root_url: https://github.com/jarviscanada/jarvis_data_eng_SylvanLewi
 
 # Introduce yourself, your academic and professional background.
 # What excites you about the software industry and your passion. At least 80 words
-summary: Professional atJarvis Consulting Group who works across application code, data pipelines, and generative AI. My background spans data governance at TD Bank Group, full-stack Java and React development at Obsidi Academy. I hold the Databricks Certified Generative AI Engineer Associate and Data Analyst Associate certifications. What excites me about software is turning a real business workflow into a working system, starting by understanding the problem the people using it are trying to solve. I am currently building AI applications in Python and want to help take AI tools from a pilot to production at scale.
+summary: Professional at Jarvis Consulting Group, who works across application code, data pipelines, and generative AI. My background spans data governance at TD Bank Group, full-stack Java and React development at Obsidi Academy. I hold the Databricks Certified Generative AI Engineer Associate and Data Analyst Associate certifications. What excites me about software is turning a real business workflow into a working system, starting by understanding the problem the people using it are trying to solve. I am currently building AI applications in Python and want to help take AI tools from a pilot to production at scale.
 # Group your skills by level.
 # Your skills can be anything software related (e.g. language, frameworks, methodologies, software, etc.).
 skills:
