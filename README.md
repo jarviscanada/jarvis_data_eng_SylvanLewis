@@ -1,14 +1,14 @@
 # Sylvan Lewis . Jarvis Consulting
 
-Business Systems Analyst with enterprise financial services experience at TD Bank and an interdisciplinary background in Political Science, Paralegal Education, and Full Stack Software Development through Obsidian Academy. My experience within TD's Enterprise Data Management Office strengthened my expertise in data governance, business process analysis, stakeholder collaboration, and enterprise technology workflows. My legal education established a strong foundation in legal research, case analysis, regulatory interpretation, and technical document drafting. Complemented by Political Science studies at York University, this background enhanced my ability to evaluate organizational structures, policies, and procedural workflows while translating complex information into actionable documentation. My software development training further strengthened my technical proficiency in Java, SQL, Python, relational databases, and application development. I am passionate about bridging business objectives, regulatory requirements, and technical execution through effective requirements engineering and systems analysis. My professional goal is to contribute to the development of scalable, reliable technology solutions that improve operational efficiency, regulatory compliance, and informed decision-making.
+Professional atJarvis Consulting Group who works across application code, data pipelines, and generative AI. My background spans data governance at TD Bank Group, full-stack Java and React development at Obsidi Academy. I hold the Databricks Certified Generative AI Engineer Associate and Data Analyst Associate certifications. What excites me about software is turning a real business workflow into a working system, starting by understanding the problem the people using it are trying to solve. I am currently building AI applications in Python and want to help take AI tools from a pilot to production at scale.
 
 ## Skills
 
-**Proficient:** Process Analysis, Jira/Confluence, SQL/RDBMS, Agile/Scrum, Git
+**Proficient:** Python, Generative AI, RDBMS/SQL, Agile/Scrum, Git/Git Actions
 
-**Competent:** Elicitation & Documentation, Excel, Data Governance, Critical Data Elements, Crossteam Collaboration
+**Competent:** Java, REST APIs, Docker, Power BI, React
 
-**Familiar:** Python, Docker, Data Analytics, Cloud Platforms, Figma
+**Familiar:** Google Cloud Platform, Microsoft Azure, Selenium/Cucumber, Linux, MongoDB
 
 ## Jarvis Projects
 
@@ -36,13 +36,15 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_SylvanLewi
 
 ## Professional Experiences
 
-**Business System Analyst, Jarvis (2026-present)**: Analyze business needs and translate them into functional requirements, technical documentation, process models, and proposed system solutions across data and software projects. Collaborate on technical projects involving SQL, PostgreSQL, Python, Docker and Git while balancing organizational objectives.
+**Software Engineer, Jarvis (2026-present)**: Analyze business needs and translate them into functional requirements, technical documentation, process models, and proposed system solutions across data and software projects. Collaborate on technical projects involving SQL, PostgreSQL, Python, Docker and Git while balancing organizational objectives.
 
-**Business Process Analyst, TD Bank (2024-2025)**: Supported data governance standards and procedures within TD Bank's Enterprise Data Management Office with cross-team collaboration in implementing new DSCIT standards. Collaborated with business and technical partners on Python-based data ingestion workflows within Collibra and updated Critical Data Elements through Jira. Connected governance compliance requirements directly with technical data solutions to improve documentation transparency, data lineage, and system reliability
+**Associate Software Engineer, TD Bank (2024-2025)**: Supported data governance standards and procedures within TD Bank's Enterprise Data Management Office with cross-team collaboration in implementing new DSCIT standards. Collaborated with business and technical partners on Python-based data ingestion workflows within Collibra and updated Critical Data Elements through Jira. Connected governance compliance requirements directly with technical data solutions to improve documentation transparency, data lineage, and system reliability
 
 **Full Stack Developer, Obsidi Academy (2024-2025)**: Completed intensive Full Stack Software Development training covering Java 17, Spring Boot, JavaScript, React, HTML5, CSS3, SQL, and PostgreSQL. Developed applications integrating RESTful APIs, JWT authentication, and relational databases while applying object-oriented programming and SOLID principles. Utilized Git, GitHub, Postman, JUnit, Selenium, and Agile methodologies to support software development, testing, and collaborative workflows.
 
-**Legal Studies & Professional Development, Independent (2020-2023)**: Pursued independent legal studies following COVID-19 disruptions to practical placement opportunities, strengthening expertise in legal research, case analysis, civil litigation, and regulatory interpretation. Developed analytical writing, legal drafting, and procedural documentation skills through self-directed study. Applied critical thinking and structured analysis to complex legal frameworks, building transferable competencies in requirements documentation, business process analysis, and regulatory compliance.
+**Junior Data Analyst, NPower Canada (Jan 2024 - Jun 2024)**: Wrote SQL and Python (Pandas, NumPy) to explore and wrangle cloud-hosted datasets and surface actionable insights. Built and iterated on operational dashboards and visualizations that reported key performance indicators to stakeholders.
+
+**Web Developer, Cee Centre for Young Black Professionals (Jul 2023 - Oct 2023)**: Built responsive front-end interfaces in JavaScript, HTML, and CSS, improving site usability.
 
 
 ## Education
@@ -52,8 +54,8 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_SylvanLewi
 
 
 ## Miscellaneous
-- IBM Data Analytics (2024)
-- Azure AI Fundamentals (2024)
+- Databricks Certified Generative AI Engineer Associate (2026)
+- Databricks Certified Data Analyst Associate (2026)
 - TD Meloche Monnex Bursary (2025)
 - Tom Janes Award for Black Scholars (2026)
 - Oussama J. Marrow Memorial Award (2026)
