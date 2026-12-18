@@ -1,6 +1,6 @@
 # Sylvan Lewis . Jarvis Consulting
 
-Professional atJarvis Consulting Group who works across application code, data pipelines, and generative AI. My background spans data governance at TD Bank Group, full-stack Java and React development at Obsidi Academy. I hold the Databricks Certified Generative AI Engineer Associate and Data Analyst Associate certifications. What excites me about software is turning a real business workflow into a working system, starting by understanding the problem the people using it are trying to solve. I am currently building AI applications in Python and want to help take AI tools from a pilot to production at scale.
+Professional at Jarvis Consulting Group who works across application code, data pipelines, and generative AI. My background spans data governance at TD Bank Group, full-stack Java and React development at Obsidi Academy. I hold the Databricks Certified Generative AI Engineer Associate and Data Analyst Associate certifications. What excites me about software is turning a real business workflow into a working system, starting by understanding the problem the people using it are trying to solve. I am currently building AI applications in Python and want to help take AI tools from a pilot to production at scale.
 
 ## Skills
 
